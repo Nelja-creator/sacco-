@@ -1,6 +1,10 @@
+# Build output
 bin/
 obj/
 *.exe
 *.o
+*.out
+
+# Code::Blocks personal files
 *.layout
 *.depend
